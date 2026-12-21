@@ -18,3 +18,6 @@ jobs:
       - name: Run tests
         run: echo "Running tests"
 
+- name: Test invalid action
+        run: exit 1
+
